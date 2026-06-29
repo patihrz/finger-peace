@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
+venv/
+.venv/
+.env.local
+*.pkl
+*.h5
+*.pt
+assets/hand_landmarker.task
