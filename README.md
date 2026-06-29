@@ -30,7 +30,7 @@ Clone repository ini:
 
 ```bash
 git clone https://github.com/patihrz/peace-blur.git
-cd peace-blur
+cd finger-peace
 ```
 
 Buat virtual environment:
